@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <EditText
+            android:id="@+id/etEditKode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:enabled="false"
+            android:hint="Kode Karyawan"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/etEditNama"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nama"
+            android:inputType="textCapWords" />
+
+        <EditText
+            android:id="@+id/etEditAlamat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Alamat"
+            android:inputType="textCapSentences|textMultiLine"
+            android:maxLines="3" />
+
+        <EditText
+            android:id="@+id/etEditTelp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="No. Telepon"
+            android:inputType="phone" />
+
+        <EditText
+            android:id="@+id/etEditUmur"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Umur"
+            android:inputType="number"
+            android:maxLength="3" />
+
+        <EditText
+            android:id="@+id/etEditPendidikan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Pendidikan"
+            android:inputType="textCapWords" />
+
+    </LinearLayout>
+</ScrollView>
