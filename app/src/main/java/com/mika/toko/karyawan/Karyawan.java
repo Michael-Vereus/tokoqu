@@ -1,9 +1,11 @@
-package com.mika.toko;
+package com.mika.toko.karyawan;
 
 import com.google.gson.annotations.SerializedName;
 
 public class Karyawan {
-    private String kode, nama, alamat, telp, pendidikan;
+    private String kode, alamat, telp, pendidikan;
+    @SerializedName("name")
+    private String nama;
     private int umur;
 
     public Karyawan(){}

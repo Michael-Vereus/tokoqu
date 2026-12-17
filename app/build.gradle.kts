@@ -45,6 +45,9 @@ dependencies {
     androidTestImplementation(libs.espresso.core)
     implementation(libs.retrofit)
     implementation(libs.retrofit.gson)
+    implementation(libs.okhttp)
+    implementation(libs.okhttp.logging)
+
     implementation("com.pusher:pusher-java-client:2.4.5")
     implementation("com.composables:icons-bootstrap-fill-android:2.2.1")
     implementation("com.composables:icons-bootstrap-outline-android:2.2.1")
